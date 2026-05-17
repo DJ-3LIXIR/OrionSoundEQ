@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio Version 18
+
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Orion Sound EQ - Standalone Plugin", "Orion Sound EQ_StandalonePlugin.vcxproj", "{BD75DEA5-7DA5-0EFF-5200-26934813E535}"
+	ProjectSection(ProjectDependencies) = postProject
+		{6C31BDFF-A67E-875C-59AA-DA9228A8A9BA} = {6C31BDFF-A67E-875C-59AA-DA9228A8A9BA}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Orion Sound EQ - VST3", "Orion Sound EQ_VST3.vcxproj", "{3D240A7C-866F-B799-DA70-DE7C3FF6C15D}"
+	ProjectSection(ProjectDependencies) = postProject
+		{6C31BDFF-A67E-875C-59AA-DA9228A8A9BA} = {6C31BDFF-A67E-875C-59AA-DA9228A8A9BA}
+		{2FAD5CA2-7A87-EAC5-8437-E3421586B9DB} = {2FAD5CA2-7A87-EAC5-8437-E3421586B9DB}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Orion Sound EQ - AAX", "Orion Sound EQ_AAX.vcxproj", "{0079A0AD-95E6-6D17-2615-1A633C8E08DE}"
+	ProjectSection(ProjectDependencies) = postProject
+		{6C31BDFF-A67E-875C-59AA-DA9228A8A9BA} = {6C31BDFF-A67E-875C-59AA-DA9228A8A9BA}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Orion Sound EQ - Shared Code", "Orion Sound EQ_SharedCode.vcxproj", "{6C31BDFF-A67E-875C-59AA-DA9228A8A9BA}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Orion Sound EQ - VST3 Manifest Helper", "Orion Sound EQ_VST3ManifestHelper.vcxproj", "{2FAD5CA2-7A87-EAC5-8437-E3421586B9DB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3D240A7C-866F-B799-DA70-DE7C3FF6C15D}.Debug|x64.ActiveCfg = Debug|x64
+		{3D240A7C-866F-B799-DA70-DE7C3FF6C15D}.Debug|x64.Build.0 = Debug|x64
+		{3D240A7C-866F-B799-DA70-DE7C3FF6C15D}.Release|x64.ActiveCfg = Release|x64
+		{3D240A7C-866F-B799-DA70-DE7C3FF6C15D}.Release|x64.Build.0 = Release|x64
+		{0079A0AD-95E6-6D17-2615-1A633C8E08DE}.Debug|x64.ActiveCfg = Debug|x64
+		{0079A0AD-95E6-6D17-2615-1A633C8E08DE}.Debug|x64.Build.0 = Debug|x64
+		{0079A0AD-95E6-6D17-2615-1A633C8E08DE}.Release|x64.ActiveCfg = Release|x64
+		{0079A0AD-95E6-6D17-2615-1A633C8E08DE}.Release|x64.Build.0 = Release|x64
+		{BD75DEA5-7DA5-0EFF-5200-26934813E535}.Debug|x64.ActiveCfg = Debug|x64
+		{BD75DEA5-7DA5-0EFF-5200-26934813E535}.Debug|x64.Build.0 = Debug|x64
+		{BD75DEA5-7DA5-0EFF-5200-26934813E535}.Release|x64.ActiveCfg = Release|x64
+		{BD75DEA5-7DA5-0EFF-5200-26934813E535}.Release|x64.Build.0 = Release|x64
+		{6C31BDFF-A67E-875C-59AA-DA9228A8A9BA}.Debug|x64.ActiveCfg = Debug|x64
+		{6C31BDFF-A67E-875C-59AA-DA9228A8A9BA}.Debug|x64.Build.0 = Debug|x64
+		{6C31BDFF-A67E-875C-59AA-DA9228A8A9BA}.Release|x64.ActiveCfg = Release|x64
+		{6C31BDFF-A67E-875C-59AA-DA9228A8A9BA}.Release|x64.Build.0 = Release|x64
+		{2FAD5CA2-7A87-EAC5-8437-E3421586B9DB}.Debug|x64.ActiveCfg = Debug|x64
+		{2FAD5CA2-7A87-EAC5-8437-E3421586B9DB}.Debug|x64.Build.0 = Debug|x64
+		{2FAD5CA2-7A87-EAC5-8437-E3421586B9DB}.Release|x64.ActiveCfg = Release|x64
+		{2FAD5CA2-7A87-EAC5-8437-E3421586B9DB}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
